@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="todo-container">
+    <h1>My Todo List</h1>
+
+    <!-- Input for new task -->
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Enter a new task...">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" role="tablist" aria-label="Filter tasks">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <div class="toolbar-actions">
+        <button id="themeToggle" class="btn-secondary" title="Toggle dark mode">Dark mode</button>
+        <button id="clearCompletedBtn" class="btn-secondary" title="Remove all completed tasks">Completed</button>
+      </div>
+    </div>
+
+    <!-- List of tasks -->
+    <ul id="taskList"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
